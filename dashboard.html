@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-title">MedAgenda</div>
+
+        <ul class="menu">
+            <li class="active">Dashboard</li>
+        </ul>
+
+        <div class="logout">Sair</div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- TOP SEARCH + BUTTON -->
+        <div class="topbar">
+            <input type="text" placeholder="Buscar paciente, consulta..." class="search">
+            <button id="btnNovoAgendamento" class="btn">Novo Agendamento</button>
+        </div>
+
+        <!-- CARDS -->
+        <div class="cards">
+            <div class="card">
+                <div class="card-title">Total Hoje</div>
+                <div class="card-number">3</div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">Agendados</div>
+                <div class="card-number">2</div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">Confirmados</div>
+                <div class="card-number">1</div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">Cancelados</div>
+                <div class="card-number">0</div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <!-- COMPROMISSOS (começa vazio, dashboard.js preenche) -->
+            <section class="box compromissos">
+                <!-- JS vai renderizar aqui -->
+            </section>
+
+            <!-- CALENDÁRIO -->
+            <section class="box calendario">
+                <h2>Calendário</h2>
+                <div id="calendar"></div>
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- =========================== -->
+<!-- MODAL DE NOVO AGENDAMENTO  -->
+<!-- =========================== -->
+
+<div id="modalAgendamento" class="modal hidden">
+  <div class="modal-content">
+
+    <div class="modal-header">
+      <h2>Novo Agendamento</h2>
+      <button class="close-modal" id="closeModalBtn">×</button>
+    </div>
+
+    <form id="formAgendamento">
+
+      <label>Nome do Paciente *</label>
+      <input type="text" id="pacienteNome" placeholder="Nome completo" required>
+
+      <label>Tipo de Compromisso *</label>
+      <select id="tipoCompromisso" required>
+        <option value="Consulta">Consulta</option>
+        <option value="Retorno">Retorno</option>
+      </select>
+
+      <div class="row">
+        <div>
+          <label>Data *</label>
+          <input type="date" id="dataAg" required>
+        </div>
+
+        <div>
+          <label>Horário *</label>
+          <input type="time" id="horaAg" required>
+        </div>
+      </div>
+
+      <label>Observações</label>
+      <textarea id="obsAg" placeholder="Detalhes adicionais..."></textarea>
+
+      <div class="modal-buttons">
+        <button type="button" class="btn-cancelar" id="cancelarModal">Cancelar</button>
+        <button type="submit" class="btn-agendar">Agendar</button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+
+<!-- =========================== -->
+<!--  SCRIPTS ÚNICOS             -->
+<!-- =========================== -->
+
+<script src="assets/js/dashboard.js"></script>
+
+</body>
+</html>

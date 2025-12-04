@@ -1,0 +1,32 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+
+
+body {
+background: #f7f7f7;
+color: #333;
+}
+
+
+.btn-primary {
+background: #6FE3B5;
+padding: 12px 22px;
+border-radius: 8px;
+color: #000;
+font-weight: 600;
+text-decoration: none;
+}
+
+
+.btn-secondary {
+border: 1px solid #6FE3B5;
+padding: 12px 22px;
+border-radius: 8px;
+color: #000;
+font-weight: 600;
+text-decoration: none;
+}
